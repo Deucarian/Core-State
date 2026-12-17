@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.core-state",
   "version": "1.1.0",
-  "displayName": "Deucarian Core State",
+  "displayName": "KernKit Core State",
   "description": "Small, standalone repository and selection services for Unity projects.",
   "license": "MIT",
   "unity": "2021.3",
