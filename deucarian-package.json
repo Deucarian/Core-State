@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.core-state",
-  "displayName": "Deucarian Core State",
+  "displayName": "KernKit Core State",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [
     "repository-state"
