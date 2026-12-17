@@ -1,4 +1,4 @@
-# Deucarian Core State
+# KernKit Core State
 
 ## Typed definition workflow
 
@@ -139,7 +139,7 @@ Open the scene and enter Play Mode. The sample creates fake project data, select
 
 ## Integrations
 
-Core State has no integration assembly and does not reference the other Deucarian packages.
+Core State has no integration assembly and does not reference the other KernKits.
 
 It is intended to be composed by consumers. For example, project code can store data in `Repository<TKey, T>` and render it with UI Binding, but that composition is not built into this package.
 
@@ -177,7 +177,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
